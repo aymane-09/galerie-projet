@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Galerie Photos Interactive</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body onload="setTabindex()">
+
+  <h1>Galerie de photos interactive</h1>
+  <h2>Passez la souris ou utilisez la touche Tab</h2>
+
+  <div id="image">Survolez ou sélectionnez une image</div>
+
+  <div class="gallery">
+    <img class="preview" src="photo1.jpg" alt="Plage calme au lever du soleil" onmouseover="upDate(this)" onmouseleave="unBack()" onfocus="upDate(this)" onblur="unBack()">
+    <img class="preview" src="photo2.jpg" alt="Montagnes enneigées sous un ciel bleu" onmouseover="upDate(this)" onmouseleave="unBack()" onfocus="upDate(this)" onblur="unBack()">
+    <img class="preview" src="photo3.jpg" alt="Forêt dense en automne" onmouseover="upDate(this)" onmouseleave="unBack()" onfocus="upDate(this)" onblur="unBack()">
+    <img class="preview" src="photo4.jpg" alt="Ville illuminée pendant la nuit" onmouseover="upDate(this)" onmouseleave="unBack()" onfocus="upDate(this)" onblur="unBack()">
+    <img class="preview" src="photo5.jpg" alt="Dunes de sable dans le désert" onmouseover="upDate(this)" onmouseleave="unBack()" onfocus="upDate(this)" onblur="unBack()">
+    <img class="preview" src="photo6.jpg" alt="Lac entouré de sapins" onmouseover="upDate(this)" onmouseleave="unBack()" onfocus="upDate(this)" onblur="unBack()">
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
